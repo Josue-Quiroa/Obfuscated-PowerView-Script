@@ -20,3 +20,7 @@ máxima reducción de firma (rompe compatibilidad con Get-NetUser, Invoke-UserHu
 . .\PowerView_obf.ps1         
 . .\PowerView_loader.ps1
 ```
+
+## Solo fue probado con Defender y AMSI 
+
+<img width="563" height="144" alt="image" src="https://github.com/user-attachments/assets/002f0b52-2ae0-448b-8093-35754dc32171" />
