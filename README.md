@@ -22,5 +22,6 @@ máxima reducción de firma (rompe compatibilidad con Get-NetUser, Invoke-UserHu
 ```
 
 ## Solo fue probado con Defender y AMSI 
+<img width="556" height="283" alt="image" src="https://github.com/user-attachments/assets/ed0b4f2f-f25d-4bb1-8509-8aee4a3e4348" />
 
-<img width="563" height="144" alt="image" src="https://github.com/user-attachments/assets/002f0b52-2ae0-448b-8093-35754dc32171" />
+
